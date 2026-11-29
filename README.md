@@ -124,6 +124,12 @@ npm run preview
 
 The browser suite serves the production build. It exercises real WASM inference on the bundled images, a deterministic live MediaStream, bimanual capture and export, language changes during capture, permission denial, track cleanup, theme switching, mobile overflow and transcript controls. To use an installed Chrome browser, set `PLAYWRIGHT_CHANNEL=chrome` before running the browser suite. Restart the dev server after editing worker code to rebuild the classic worker bundle.
 
+## DevOps: automated checks and deployment
+
+[GitHub Actions](https://github.com/koustav24/Sign-Language-Detection-Project/actions/workflows/ci.yml) runs on pushes and pull requests. It sets up Node.js 24, installs the exact dependency versions from the lockfile with `npm ci`, runs `npm test`, and checks that `npm run build` succeeds. Open a run and select **Test and build** to see the individual step logs.
+
+Vercel builds and deploys the site independently from the GitHub integration. The Actions workflow does not deploy the site or block Vercel deployments.
+
 ## Sources and assets
 
 - The hand landmark and static handshape outputs come from the [Google MediaPipe Gesture Recognizer](https://developers.google.com/edge/mediapipe/solutions/vision/gesture_recognizer?tab=Web). The project includes the [version 1 FP16 gesture bundle](https://storage.googleapis.com/mediapipe-models/gesture_recognizer/gesture_recognizer/float16/1/gesture_recognizer.task).
