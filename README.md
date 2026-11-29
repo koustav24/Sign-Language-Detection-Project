@@ -6,6 +6,11 @@ Signa Studio is a React and TypeScript workspace for tracking hand and upper-bod
 
 The report starts at the linked table of contents and covers system architecture, the MediaPipe landmark pipeline, static classification and calibration, deployment, and functional tests.
 
+## How to Demo
+
+1. Open the [Vercel demo](https://sign-language-detection-project.vercel.app/). Under **Sample frame**, select **ASL letter A photo** to check recognition without a camera.
+2. For live A or B, select **ASL**, click **Start camera**, allow access, then hold the sign steady. Use **Train a sign** only if the built-in rules miss your signing angle.
+
 ## Output
 
 These live webcam captures show the built-in ASL result and its insertion into the Sentence Builder. The camera images are cropped for privacy.
