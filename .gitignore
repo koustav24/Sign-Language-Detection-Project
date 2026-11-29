@@ -1,0 +1,8 @@
+node_modules/
+dist/
+public/runtime/
+src/vision/generated/
+test-results/
+playwright-report/
+.openai/*.local.*
+*.tsbuildinfo
