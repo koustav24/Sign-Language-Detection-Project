@@ -2,7 +2,23 @@
 
 Signa Studio is a React and TypeScript workspace for tracking hand and upper-body landmarks in ASL, BSL and ISL sessions, with static fingerspelling recognition. It opens with an analyzable sample image. **Start camera** switches to a local webcam. The browser requests no audio.
 
-## Run
+**[Live demo on Vercel](https://sign-language-detection-project.vercel.app/)** · **[Project report (PDF)](docs/Sign-Language-Detection-Report.pdf)**
+
+The report starts at the linked table of contents and covers system architecture, the MediaPipe landmark pipeline, static classification and calibration, deployment, and functional tests.
+
+## Output
+
+These live webcam captures show the built-in ASL result and its insertion into the Sentence Builder. The camera images are cropped for privacy.
+
+![Live ASL A: hand-landmark overlay, A in the recognized-letter panel, and ABA in Sentence Builder](docs/assets/asl-a-output.jpg)
+
+*ASL A recognized with the built-in rules. Sentence Builder shows ABA.*
+
+![Live ASL B: hand-landmark overlay, B in the recognized-letter panel, and ABAB in Sentence Builder](docs/assets/asl-b-output.jpg)
+
+*ASL B recognized with the built-in rules. Sentence Builder shows ABAB.*
+
+## Run locally
 
 Use Node.js 22.18 or newer and npm. From this directory run:
 
